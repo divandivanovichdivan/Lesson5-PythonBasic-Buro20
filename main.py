@@ -7,15 +7,15 @@ import random
 WIDTH: Final = 500
 HEIGHT: Final = 500
 COLORS: Final = {
-    "seagreen": "Морской зеленый", 
-    "darkcyan": "Глубокий сине-зелёный", 
-    "lightseagreen": "Светло-морской зеленый", 
-    "deepskyblue": "Глубокий небесно-голубой", 
+    "seagreen": "Морской зеленый",
+    "darkcyan": "Глубокий сине-зелёный",
+    "lightseagreen": "Светло-морской зеленый",
+    "deepskyblue": "Глубокий небесно-голубой",
     "royalblue": "Королевский синий",
-    "blue": "Синий", 
-    "mediumblue": "Умеренный синий", 
+    "blue": "Синий",
+    "mediumblue": "Умеренный синий",
     "darkblue": "Тёмно-синий",
-    "slateblue": "Аспидно-синий", 
+    "slateblue": "Аспидно-синий",
     "blueviolet": "Сине-фиолетовый"
     }
 
@@ -26,7 +26,7 @@ def get_number_of_racers():
         print("Введено некорректное число.")
         racers = input("Введите кол-во черепах для гонки (от 2 до 10): ")
     return int(racers)
-    
+
 
 def init_turtle(coords, name):
     screen = turtle.Screen()
@@ -57,7 +57,7 @@ def race(colors):
             distance = random.randint(1, 20)
             current_turtle[0].fd(distance)
             x, y = current_turtle[0].pos()
-            if y >= HEIGHT // 2 -10:
+            if y >= HEIGHT // 2 - 10:
                 return COLORS[current_turtle[1]]
 
 
